@@ -6,7 +6,7 @@
 Un systeme de fichiers structure qui donne a Claude Code une memoire persistante, des agents specialises, et une architecture cognitive. Sans brain, chaque session repart de zero. Avec brain, Claude sait qui tu es et ou tu en es.
 
 ### C'est gratuit ?
-Le tier free est complet et fonctionnel — 19 agents, 6 sessions, BSI, dashboard. Pas de cle API requise. Les tiers superieurs (featured, pro, full) debloquent des agents et capacites supplementaires.
+Le tier free est complet et fonctionnel — 19 agents, 4 typpes de sessions, BSI, dashboard. Pas de cle API requise. Les tiers superieurs (featured, pro, full) debloquent des agents et capacites supplementaires.
 
 ### Ca marche sur Mac/Windows ?
 Claude Code tourne sur Mac, Windows et Linux. Le brain est teste principalement sur Linux (Ubuntu/Debian). Mac devrait fonctionner sans probleme. Windows avec WSL.
