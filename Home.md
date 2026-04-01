@@ -47,4 +47,4 @@ Pas de cloud, pas de compte, pas d'abonnement. Juste des fichiers, sur ta machin
 ---
 
 *Construit par un humain, un brain, et beaucoup de sessions nocturnes.*
-*[brain.tetardtek.com](https://brain.tetardtek.com)*
+*[brain.tetardtek.com/ui](https://brain.tetardtek.com/ui)*
